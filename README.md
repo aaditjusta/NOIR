@@ -30,7 +30,3 @@ For a Node host, build with `npm ci --include=dev && npm run build`, start with 
 The active app builds on the React prototype and photographs from the supplied ZIP. It uses a curated set of ten sample entries. Verify all photo identities, specifications, prices and usage rights before public use. USD amounts, race results and option prices illustrate UI behaviour. The gallery exposes the original 217-frame interaction through a slider. Configuration changes the estimate and saved specification, while the studio photos stay fixed. Print uses the browser's PDF option.
 
 The original static login stored passwords in plain text. This edition uses a display name on one device, without authentication. The garage is shared by users of that browser profile. Booking checks the form locally and saves only model, day and slot. There is no dealer integration. The Concierge uses matching rules. The legacy static pages are preserved in your original upload.
-
-## Presentation
-
-Open Presentation.html locally from the extracted folder. Use the arrow keys or the buttons. Review VIVA.md before rehearsing and add your own contributions and deployment evidence.
